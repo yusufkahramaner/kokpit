@@ -1,0 +1,18 @@
+{
+  "name": "quota-cockpit",
+  "displayName": "Kokpit",
+  "description": "Local multi-account Google Antigravity Gemini & Claude quota and reset tracker plugin (Nagdos Technology). Built-in EN/TR UI.",
+  "logo": "assets/logo.svg",
+  "version": "1.0.0",
+  "author": {
+    "name": "Yusuf KAHRAMANER — Nagdos Technology",
+    "url": "https://www.kahramaner.com"
+  },
+  "homepage": "https://www.nagdos.com",
+  "repository": "https://github.com/yusufkahramaner/kokpit",
+  "suggestedPrompts": [
+    "Open Kokpit and show all account quotas",
+    "Which accounts currently have available Gemini or Claude quota?",
+    "When does the next exhausted account reset?"
+  ]
+}

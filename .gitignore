@@ -1,0 +1,8 @@
+# Runtime & generated artifacts (never commit)
+data/accounts.json
+*.tmp
+node_modules/
+plugin/node_modules/
+plugin/dist/
+.DS_Store
+Thumbs.db

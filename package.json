@@ -1,0 +1,15 @@
+{
+  "name": "kokpit",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Kokpit — Native Antigravity Multi-Account Gemini & Claude Quota Tracker Plugin (EN / TR)",
+  "author": "Yusuf KAHRAMANER — Nagdos Teknoloji",
+  "homepage": "https://github.com/yusufkahramaner/kokpit",
+  "type": "module",
+  "scripts": {
+    "setup": "powershell -NoLogo -NoProfile -ExecutionPolicy Bypass -File scripts/setup.ps1",
+    "uninstall": "powershell -NoLogo -NoProfile -ExecutionPolicy Bypass -File scripts/uninstall.ps1",
+    "test": "node --test test/plugin.test.mjs",
+    "check": "node --check plugin/mcp-server.mjs && node --check plugin/build-ui.mjs && node --check plugin/ui-src/client.mjs"
+  }
+}
